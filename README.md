@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hey, I'm Chandana! 🌷
 
-<!--
-**Chandana197/Chandana197** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Product Manager | Building Products with Purpose
 
-Here are some ideas to get you started:
+Welcome to my corner of GitHub!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm passionate about understanding user problems, exploring product opportunities, and creating meaningful solutions.
+
+### My Product Interests
+- Product Strategy
+- User Research
+- Product Roadmaps
+- PRDs & User Stories
+- Product Analytics
+- Agile & Prioritization
+
+### My Projects
+Coming soon! 🚀
+
+### My Current Goal
+Seeking Product Management internship opportunities where I can learn, contribute, and grow by solving real-world problems.
+
+**Think • Build • Learn • Improve**
